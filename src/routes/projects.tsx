@@ -2,9 +2,14 @@ import ProjectList from "@/components/project-list";
 import { createFileRoute } from "@tanstack/react-router";
 import projectData from "@/data/projects.json";
 import { projectListSchema } from "@/lib/schema";
+import CenteredLayout from "../layouts/centeredLayout";
 
 export const Route = createFileRoute("/projects")({
-  component: RouteComponent,
+  component: () => (
+    <CenteredLayout>
+      <RouteComponent></RouteComponent>
+    </CenteredLayout>
+  ),
 });
 
 function RouteComponent() {

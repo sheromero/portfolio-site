@@ -7,9 +7,14 @@ import { Link } from "@tanstack/react-router";
 import projectData from "@/data/projects.json";
 import { projectListSchema } from "@/lib/schema";
 import TechStack from "@/components/tech-stack";
+import CenteredLayout from "../layouts/centeredLayout";
 
 export const Route = createFileRoute("/")({
-  component: App,
+  component: () => (
+    <CenteredLayout>
+      <App />
+    </CenteredLayout>
+  ),
 });
 
 const BIRTH_YEAR = 2001;

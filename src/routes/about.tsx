@@ -1,8 +1,13 @@
 import TechStack from "@/components/tech-stack";
 import { createFileRoute } from "@tanstack/react-router";
+import CenteredLayout from "../layouts/centeredLayout";
 
 export const Route = createFileRoute("/about")({
-  component: RouteComponent,
+  component: () => (
+    <CenteredLayout>
+      <RouteComponent></RouteComponent>
+    </CenteredLayout>
+  ),
 });
 
 function RouteComponent() {

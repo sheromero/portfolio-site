@@ -34,6 +34,14 @@ export default function Header() {
                 About
               </Link>
             </TabsTrigger>
+                        <TabsTrigger asChild value="/cars">
+              <Link
+                to="/cars"
+                className="px-4 py-2 text-sm font-medium data-[state=active]:text-primary focus:outline-none"
+              >
+                Car Search
+              </Link>
+            </TabsTrigger>
           </TabsList>
         </Tabs>
         <ThemeToggle />
